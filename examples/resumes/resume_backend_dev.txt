@@ -1,0 +1,6 @@
+John Smith - Backend Engineer
+
+7 years building scalable backend systems in Java and Go. Experience with
+Kubernetes, Docker, PostgreSQL, and microservices architecture. Led
+migration of a monolith to microservices, reducing latency by 40%.
+Familiar with CI/CD pipelines and AWS.

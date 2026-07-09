@@ -1,0 +1,8 @@
+Alex Rivera - Machine Learning Engineer
+
+5 years of experience building deep learning models with PyTorch, including
+CNN and ResNet architectures for computer vision tasks. Worked extensively
+on medical imaging pipelines (MRI, NIfTI format) with segmentation and
+classification models. Applied explainability techniques including
+Grad-CAM and SHAP to production models. Published research on class
+imbalance handling in medical imaging datasets.

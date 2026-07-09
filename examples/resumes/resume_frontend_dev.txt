@@ -1,0 +1,6 @@
+Jane Doe - Frontend Developer
+
+5 years of experience building responsive web applications with React,
+TypeScript, and CSS. Skilled in UI/UX design, Figma prototyping, and
+accessibility standards. Experience with Redux, Next.js, and REST API
+integration. Led a small team building an e-commerce platform.

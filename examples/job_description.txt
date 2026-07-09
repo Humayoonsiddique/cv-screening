@@ -1,0 +1,10 @@
+Machine Learning Engineer - Computer Vision
+
+We are looking for a Machine Learning Engineer with strong experience in
+deep learning, computer vision, and PyTorch. Responsibilities include
+building and training CNN-based models for image classification and
+segmentation, working with medical imaging data (MRI/CT/NIfTI), and
+deploying models to production. Experience with ResNet architectures,
+explainable AI techniques (Grad-CAM, SHAP), and Python is required.
+Familiarity with MONAI, class imbalance handling, and research publication
+is a strong plus.
